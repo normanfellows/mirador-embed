@@ -1,8 +1,22 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <script src="https://unpkg.com/mirador@latest/dist/mirador.min.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mirador Workspace</title>
+    <link rel="stylesheet" href="path/to/mirador.css">
+    <script src="path/to/mirador.js"></script>
 </head>
 <body>
-  <div id="mirador"></div>
+    <div id="mirador-div"></div>
+    <script>
+        var miradorInstance = Mirador.viewer({
+            id: 'mirador-div',
+            windows: [{
+                manifestId: 'YOUR_MANIFEST_URL',
+                canvasIndex: 0
+            }]
+        });
+    </script>
 </body>
 </html>
